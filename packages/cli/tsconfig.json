@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "paths": {
+      "@pc/core": ["../core/dist"],
+      "@pc/commands-file": ["../commands/file/dist"]
+    }
+  },
+  "include": ["src/**/*"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@pc/cli",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "bin": {
+    "pc": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "echo 'Linting @pc/cli'"
+  },
+  "dependencies": {
+    "@pc/core": "file:../core",
+    "@pc/commands-file": "file:../commands/file",
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "pc",
+  "version": "1.0.0",
+  "description": "A modular CLI tool for organizing commands",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm test --workspaces",
+    "lint": "npm run lint --workspaces"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/yargs": "^17.0.35",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "yargs": "^18.0.0"
+  }
+}
