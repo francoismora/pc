@@ -12,6 +12,7 @@
   "dependencies": {
     "@pc/core": "file:../core",
     "@pc/commands-file": "file:../commands/file",
+    "@pc/commands-extract": "file:../commands/extract",
     "commander": "^11.0.0"
   },
   "devDependencies": {

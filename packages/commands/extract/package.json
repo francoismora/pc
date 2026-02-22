@@ -1,0 +1,20 @@
+{
+  "name": "@pc/commands-extract",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@pc/core": "file:../../core",
+    "pdf-parse": "^1.1.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "@types/pdf-parse": "^1.1.5",
+    "typescript": "^5.0.0"
+  }
+}
